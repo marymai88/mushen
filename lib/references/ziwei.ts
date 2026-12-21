@@ -1388,4 +1388,18 @@ Chấm mỗi bên từ 0 đến 5. Bên kéo tới hơn 2 điểm thì làm. Nga
 
 Nguyên tắc giọng văn: dẫn chứng bằng sao và cung, không phán sống chết, không hù dọa để bán giải hạn, luôn nói “đây là xu hướng” chứ không phải định mệnh, và nhắc rằng *đức năng thắng số*.
 
+## Câu phú then chốt từ Tử Vi Bổ Túc
+
+Rút từ \`phu-bo-tuc.md\` (Nguyễn Mạnh Bảo, 1958). Chỉ dùng khi lá số có đủ điều kiện của câu phú. Bỏ các lời đoán về mồ mả, ma quỷ, chết yểu và định kiến giới.
+
+- **Nguyên tắc:** âm dương thuận lý (năm âm Mệnh ở cung âm, năm dương Mệnh ở cung dương) được thêm thuận lợi. *Mệnh hảo bất như vận hảo*. *Hung tinh đắc địa phát dã như lôi, cát tinh miếu vượng tầm thường sự nghiệp*. *Nhật Nguyệt thủ bất như chiếu, Khoa Quyền củng bất như lâm*. Đại tiểu hạn trùng phùng thì cát càng thịnh, hung càng nặng.
+- **Ngũ hành hạn:** Mệnh Mộc hạn tốt ở Hợi, Dần, Mão, kém ở Thân, Dậu; Mệnh Hỏa tốt ở Dần, Ngọ, Tị, kém ở Tuất, Hợi; Mệnh Kim tốt ở Thân, Dậu, kém ở Sửu, Dần; Mệnh Thủy, Thổ tốt ở Thân, Hợi, Tý, kém ở Thìn, Tị.
+- **Sao giải:** Thiên Đức, Nguyệt Đức, Giải Thần, Thiên Quan, Thiên Phúc trừ hung. Thiên Giải gỡ Đà Kiếp. Nguyệt Đức hóa Phá Quân hãm ở Mão Dậu. Tuần Triệt giảm hại Không Kiếp ở Mệnh. Tử Vi ở Mệnh giữ được khi hạn suy. Thiên Đồng hóa giải Hổ, Tang, Điếu, Bệnh. Thiên Phủ ở Tật thì ít bệnh.
+- **Mệnh, Thân:** Mệnh vô chính diệu cần Tam Không hoặc Nhật Nguyệt sáng chiếu mới tốt. Khôi Việt ở Mệnh thì làm đầu. Quyền Lộc đồng cung hợp kinh doanh lớn. Dương Đà ở Mệnh hãm dễ vạ miệng. Địa Kiếp đơn thủ thì cho mình phải người trái. Liêm Trinh, Tham Lang ở Tị Hợi: nhiều cát tinh thì giàu sang, ít cát tinh thì vất vả và dễ dính kiện tụng.
+- **Tiền và tài sản:** *Kiếp Không lâm Tài Phúc* là chỗ rò tiền lớn nhất. *Lưỡng Hao kỵ Tài*. *Thiên Riêu cư Tài* hao vì ăn chơi. *Hóa Kỵ Điền Tài phản vi giai*. *Lộc Mã Thiên Di sinh tài hữu lực*. *Lộc cư Nô bộc* thì lợi cho người. *Tuần Triệt ngộ Lộc Tồn* khó giữ của cha ông. Hóa Lộc ở tứ mộ (Thìn, Tuất, Sửu, Mùi) thì vui ít buồn nhiều.
+- **Quan hệ:** Thiên Tướng, Đồng Lương ở Phu Thê thì hòa hợp. Vũ Sát, Liêm Trinh, Không Kiếp, Phá Quân gặp Không ở Phu Thê thì hôn nhân nhiều thử thách, hợp kết hôn muộn. Tuần Triệt ở Phu Thê thì hay khắc khẩu. Phục Binh và Hóa Kỵ ở Phu Thê thì lúc thân lúc giận. Cự Môn ở Phu Thê hay bất mãn.
+- **Đi xa:** Kiếp Không ở Thiên Di thì đi xa dễ mất mát. Thiên Mã gặp Hỏa, Hình, Kỵ thì đi xa cần cẩn thận. Tuần Triệt ở Phụ Mẫu thì thành danh nơi xa.
+- **Hạn:** Khoa Quyền Lộc Mã là hạn hiển vinh. Quan Phù và Thái Tuế là hạn giấy tờ, kiện tụng. Phục Binh, Thái Tuế, Hóa Kỵ là hạn cạnh tranh. Kiếp, Không, Hình, Kỵ, Đà, Dương là hạn gian nan và bệnh. Thất Sát đơn thủ Mệnh ở Thìn Tuất mà hai hạn trùng phùng là năm phòng thủ nặng nhất.
+- **Kết:** *Như người âm chất diên niên, dù có hãm địa cũng yên bảo toàn*.
+
 `;
