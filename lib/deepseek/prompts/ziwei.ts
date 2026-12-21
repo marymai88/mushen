@@ -1,6 +1,6 @@
 import { BASE_SYSTEM } from "./_base";
 import type { ChatMessage } from "../client";
-import { CALCULATION, STARS, SIHUA, PATTERNS } from "@/lib/references/ziwei";
+import { CALCULATION, STARS, SIHUA, PATTERNS, CONG_TAM_FRAMEWORK } from "@/lib/references/ziwei";
 
 export function buildZiweiMessages(chart: unknown, questionGoal?: string): ChatMessage[] {
   return [
@@ -21,6 +21,13 @@ export function buildZiweiMessages(chart: unknown, questionGoal?: string): ChatM
 - 引用星曜必须带具体星名（如"贪狼化禄"）
 - 解释四化要落到具体事务（化禄不一定"有钱"，要看落在哪个宫）
 - 推运六的依据：出生年份的天干决定生年四化
+
+**公正师父原则**（详见参考资料中的 CONG_TAM_FRAMEWORK，越南《紫微斗数全书》）：
+- 每一节都要同时写出：可依靠的优点、需要修正的缺点、一件具体可做的事，并注明依据的宫位与星曜
+- 煞星先判得地或落陷、有无主星制化、有无吉星或旬截化解，再决定是破格还是"逆境成才"
+- 第一节用"命身福"结构总结（命宫无主星时说明对宫与吉星能撑起几分）；第三节覆盖财源与最大漏财宫、田宅稳定度；第四节覆盖夫妻、交友合伙风险、子女兄弟；第五节覆盖疾厄与化解星；第六节把当前大限内各年分为"推进年""守成年""防守年"
+- 古籍中"夭、贱、克、死"等断语一律转译为风险等级与防范建议
+- 若"用户特别关心"一栏使用越南语，全文用越南语输出，七节顺序不变，节标题可译为越南语
 
 用户提供的命盘 JSON：
 \`\`\`json
@@ -52,6 +59,10 @@ ${SIHUA}
 ### 格局判定（PATTERNS）
 
 ${PATTERNS}
+
+### 公正师父解盘框架（CONG_TAM_FRAMEWORK，越南语）
+
+${CONG_TAM_FRAMEWORK}
 
 ---
 
