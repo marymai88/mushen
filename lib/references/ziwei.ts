@@ -1489,6 +1489,90 @@ Duyệt danh sách dưới đây. Chỉ viết những bộ có thật trên lá
 
 Tên dân gian không có trong sách (ví dụ “Đào Không Sát”) thì ghi “ngoài sách” và chỉ đọc những sao thực có.
 
+## Tượng của các sao và cách ghép tượng
+
+Mỗi cung phải được đọc bằng tượng: sao chính tinh là gì, sao đi kèm là gì, sao xung chiếu là gì, rồi ghép các tượng lại thành một hình ảnh của đời sống. Cột “Nguồn” ghi **Sách** khi *Tử Vi Tổng Hợp* (TVTH) hoặc Toàn Thư viết thẳng, **Suy luận** khi ghép từ nghĩa sao trong sách.
+
+### Chính tinh
+
+| Sao | Tượng | Nghĩa suy ra khi luận | Nguồn |
+| --- | --- | --- | --- |
+| Tử Vi | Vua, đế tinh | Lòng tự trọng, nhu cầu làm chủ; cần Tả Hữu như vua cần lương thần | Sách |
+| Thiên Phủ | Cái kho lớn của trời | Tích trữ, quản lý, tài chính, ngân khố, ngân sách | Sách |
+| Thiên Tướng | Con ấn (con dấu); vị tướng của trời; cây bút | Chữ tín, chính trực, cứu giúp, thấy bất bình không nhịn; giấy tờ, ký kết | Sách (Ấn theo Toàn Thư) |
+| Vũ Khúc | Tài tinh | Kinh tế, làm ra tiền; tài nghệ | Sách |
+| Thất Sát | Võ tướng | Quyết đoán, sát phạt, võ cách | Sách |
+| Phá Quân | Phá cũ, hao | Dám làm lại từ đầu; hãm thì hám lợi, hao | Sách |
+| Tham Lang | Con buôn | Ham muốn, óc kinh doanh, hám lợi; đắc thì giàu sau 30, hãm thì đầu cơ | Sách |
+| Liêm Trinh | Liêm chính và hình ngục | Tự ái lớn; đi với Tham ở Tị Hợi là ngục hình, tai tiếng | Sách |
+| Thiên Cơ | Máy móc, sự tinh xảo | Mưu trí, kỹ thuật; đắc là kỹ sư, hãm là thợ máy | Sách |
+| Thái Dương | Mặt trời | Cha, chồng, danh tiếng, mắt, thần kinh, điện | Sách |
+| Thái Âm | Mặt trăng | Mẹ, vợ, bất động sản, mắt, tâm lý, điện | Sách |
+| Thiên Đồng, Thiên Lương | Phúc tinh | Cứu độ, làm việc nghĩa; Cơ Lương là sư phạm | Sách |
+| Cự Môn | Ám tinh, cái miệng | Tranh luận, luật, cạnh tranh, đa nghi; ở Tật là tiêu hóa, họng | Sách |
+
+### Phụ tinh thường dùng để ra tượng
+
+| Sao | Tượng | Nghĩa suy ra khi luận | Nguồn |
+| --- | --- | --- | --- |
+| Thiên Khôi, Thiên Việt | Khôi là bằng sắc, Việt là bút nghiên | Quý nhân, đỗ đạt, đứng đầu, ganh đua hướng thượng | Sách |
+| Văn Xương, Văn Khúc | Chữ nghĩa từ tình cảm | Viết, nói chân thành, thi văn; ở Tài có khi là đỏ đen | Sách |
+| Hóa Khoa | Trí tuệ thuần túy | Học vấn, danh tiếng, lý thuyết | Sách |
+| Hóa Quyền | Quyền hành | Tiếng nói có sức nặng; ở Tý Ngọ là quyền trong bóng tối | Sách |
+| Hóa Lộc | Lộc, sự sành điệu | Tiền; gu thưởng thức (nhạc, ăn uống) | Sách |
+| Hóa Kỵ | Cái lưỡi; hóa chất | Thị phi, đố kỵ, cãi lý; dược | Sách |
+| Tả Phù, Hữu Bật | Người phò tá | Được giúp, chung vốn, đa nghệ; đi với Khoa là nhiều ngoại ngữ | Sách |
+| Lộc Tồn | Của đứng yên | Tiền bạc ổn định, giữ của, cho thuê, cho vay | Sách |
+| Thiên Mã | Con ngựa, xe cộ, phương tiện | Lưu động, tháo vát, đi xa, môi giới, vận tải; chân tay | Sách |
+| Đại Hao, Tiểu Hao | Hao tán | Riêng ở Mão Dậu là dòng tiền luân lưu, phân phối | Sách |
+| Tấu Thư | Tờ giấy; ngón tay tinh tế | Khéo nói, ngoại giao, văn bản; hoa tay nghệ thuật | Sách |
+| Đà La | Mực | Viết; chậm mà dai; chân tay | Sách |
+| Lưu Hà | Dòng nước | Nói lưu loát; đường thủy | Sách |
+| Thanh Long | Con rồng | Gặp Lưu Hà là rồng gặp nước, gặp Hóa Kỵ là rồng gặp mây: vận hội | Sách |
+| Thái Tuế | Miệng lưỡi, lẽ phải | Lý luận, tranh biện, luật | Sách |
+| Quan Phù, Quan Phủ | Quan tòa | Thi đua, cạnh tranh, pháp luật | Sách |
+| Bạch Hổ | Con cọp | Lý luận hùng hồn; máu; với Phi Liêm là hổ mọc cánh | Sách |
+| Phi Liêm | Đôi cánh | Nhanh; hàng không | Sách |
+| Long Trì | Rồng, ao hồ, cái mũi | Nhà khang trang, thẩm mỹ, kiến trúc | Sách |
+| Phượng Các | Chim phượng, cái tai | Nhà cửa, thẩm mỹ, âm nhạc | Sách |
+| Hoa Cái | Cái lọng | Uy nghi, hình ảnh, chưng diện | Sách |
+| Quan Đới | Cái đai | Chức vị, quyền hành | Sách |
+| Quốc Ấn | Ấn, huy chương | Chức tước, bằng khen | Sách |
+| Thiên Hình | Dao, kéo, kim khí | Kỷ luật, luật, mổ xẻ, cắt | Sách |
+| Kiếp Sát | Mũi kim, vật nhọn | Châm cứu, may, phẫu thuật; tai nạn | Sách |
+| Kình Dương | Chân tay, sự cứng | Ganh đua; với Lực Sĩ là tài chưa được dùng | Sách |
+| Thiên Y | Thuốc men | Y dược, vệ sinh, hay dùng thuốc | Sách |
+| Thiên Trù | Lộc ăn | Ăn uống, quà biếu, ẩm thực | Sách |
+| Tuế Phá / Phá Toái | Răng / cuống họng | Nha khoa / tai mũi họng | Sách |
+| Mộc Dục, Thai | Tử cung, bào thai | Sinh nở, phụ khoa | Sách |
+| Hỷ Thần, Thiên Hỷ | Niềm vui | Giúp vui, giải trí | Sách |
+| Đào Hoa, Hồng Loan | Sức hút; bàn tay khéo (Hồng) | Duyên, nghệ thuật, làm đẹp | Sách |
+| Tam Thai, Bát Tọa | Ghế ngồi | Vị trí; ở Tài Điền là trời sinh voi sinh cỏ, vô tư với tiền | Sách |
+| Thiên Khốc, Thiên Hư | Tiếng khóc, sự trống | Lo âu; ở Tý Ngọ là tiền bần hậu phú | Sách |
+| Ân Quang, Thiên Quý | Ơn trời | Quý nhân, phúc, cổ đông thân tín | Sách |
+| Phục Binh, Thiên Không | Quân phục kích | Thủ đoạn, mưu mẹo, bị gài | Sách |
+| Cô Thần, Quả Tú, Đẩu Quân | Sự riêng lẻ | Giữ của, tự ái ngầm, cô đơn | Sách |
+| Tuần, Triệt | Cái chặn, nhát cắt | Làm chậm, làm mất phần lớn; với Sát Phá Liêm Tham thì lại hợp | Sách |
+
+Với Quan Phù, Tam Thai, Bát Tọa, Khốc Hư, Phục Binh, Cô Quả và Tuần Triệt, hình tượng lấy theo tên sao, còn cột nghĩa lấy từ sách.
+
+### Cách ghép tượng để phán đoán
+
+1. **Tượng chính tinh** cho biết cung đó “là cái gì” (cái kho, con dấu, cái máy, cái miệng).
+2. **Tượng phụ tinh đồng cung** cho biết cái đó “đang làm gì” (kho có dòng chảy qua, con dấu bị dao kề, cái máy có bánh xe).
+3. **Tượng sao xung chiếu** cho biết “ai hoặc cái gì đang tác động từ bên ngoài”.
+4. **Tượng tam hợp và giáp cung** cho biết “chỗ dựa” và “áp lực hai bên”.
+5. Ghép lại thành một câu hình ảnh, rồi dịch câu đó ra nghề, tính cách hoặc sự việc hiện đại. Ghi rõ là Sách hay Suy luận.
+
+**Ví dụ ghép tượng:**
+
+- Thiên Phủ (kho) với Song Hao ở Mão Dậu (dòng tiền luân lưu): kho có dòng chảy lớn, tức kho kinh doanh. Đọc ra: thương hiệu riêng, phân phối, nhiều điểm bán.
+- Thiên Tướng (ấn) với Thiên Hình (dao) ở Tài: con dấu bị dao kề. TVTH: tai họa vì tiền khó tránh. Đọc ra: đừng ký bảo lãnh, cẩn thận pháp lý về tiền.
+- Thiên Cơ (máy) với Thiên Mã (ngựa): máy có bánh xe. TVTH: máy xe, tàu, máy bay. Đọc ra: kỹ thuật ô tô, hàng không, logistics công nghệ.
+- Thiên Cơ (máy) với Thái Âm hoặc Thiếu Dương, Thiếu Âm (điện): máy điện tử. Suy luận: IT, phần cứng.
+- Tấu Thư (giấy, ngón tay khéo) với Hồng Loan (bàn tay khéo) và Thiên Hình (kéo): bàn tay khéo cầm kéo. Suy luận: cắt tóc, may đo, làm nail.
+- Bạch Hổ (cọp) với Phi Liêm (cánh): hổ mọc cánh. TVTH: điềm lành tạo của, có thể là vận chuyển hàng không.
+
 ## Phần 4: sự nghiệp và tiền bạc (Mệnh, Tài, Quan, Di)
 
 Bốn cung này đọc cùng nhau vì chúng chiếu vào nhau. Nếu Thân cư một trong bốn cung, cung đó nặng ngang Mệnh. TVTH (chương 11) nhắc: muốn định nghề thì xem Quan, Mệnh, Thân trước, rồi Tài, Phúc, Nô và Di; khi khó xác định thì nói năng khiếu và ước đoán nghề hợp với năng khiếu đó.
@@ -1497,7 +1581,7 @@ Bốn cung này đọc cùng nhau vì chúng chiếu vào nhau. Nếu Thân cư 
 
 1. **Trong cung:** chính tinh, phụ tinh, Tứ Hóa, vòng Tràng Sinh, Tuần Triệt.
 2. **Xung chiếu, tam hợp, giáp cung:** ghi rõ sao từng phía.
-3. **Sao chính tượng cho điều gì:** giải nghĩa hình tượng (ví dụ Thiên Phủ là cái kho, Thiên Tướng là con dấu, Thái Tuế là miệng lưỡi và lẽ phải), rồi nối với vị trí trên lá số này.
+3. **Ghép tượng (theo bảng Tượng của các sao):** giải nghĩa hình tượng (ví dụ Thiên Phủ là cái kho, Thiên Tướng là con dấu, Thái Tuế là miệng lưỡi và lẽ phải), rồi nối với vị trí trên lá số này.
 4. **Điểm sáng:** mỗi ý một sao hoặc một bộ sao, kèm câu sách.
 5. **Điểm tối, nói thẳng:** Kỵ, sát tinh, phi Kỵ, tự hóa Kỵ, Lộc gặp Tuần Triệt.
 6. **Làm sao cho cung sáng hơn:** việc cụ thể, gắn với sao cứu giải có sẵn.
