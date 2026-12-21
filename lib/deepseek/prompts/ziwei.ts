@@ -1,6 +1,6 @@
 import { BASE_SYSTEM } from "./_base";
 import type { ChatMessage } from "../client";
-import { CALCULATION, STARS, SIHUA, PATTERNS, CONG_TAM_FRAMEWORK } from "@/lib/references/ziwei";
+import { CALCULATION, STARS, SIHUA, PATTERNS, CONG_TAM_FRAMEWORK, DAN_Y_MAU } from "@/lib/references/ziwei";
 
 export function buildZiweiMessages(chart: unknown, questionGoal?: string): ChatMessage[] {
   return [
@@ -29,7 +29,7 @@ export function buildZiweiMessages(chart: unknown, questionGoal?: string): ChatM
 - 古籍中"夭、贱、克、死"等断语一律转译为风险等级与防范建议
 - 先星后论：结论必须从星曜、宫位推导；"用户特别关心"或对话中用户自述的职业、外语、性格、处境不得作为前提倒推，吻合时只在结论之后作为印证
 - 每张命盘独一无二：不套模板，点明该盘独有的同宫、对宫、三合、夹宫与四化组合；庙旺得陷只是因素之一，重点写每宫亮点与暗点
-- 落到现代现实：每个主要宫位给出具体行业、岗位、商业模式和现实场景（并注明来源星曜），行业按契合度排序并写出应避开的方向
+- 落到现代现实：按 DAN_Y_MAU 的星曜–职业对照表，每个主要宫位给出具体行业、岗位、商业模式和现实场景（并注明来源星曜），行业按契合度排序并写出应避开的方向
 - 语气温厚而直言，事业方面多鼓励；越南语输出时称对方为 "bạn"，不用 "thầy/con"
 - 若"用户特别关心"一栏使用越南语，全文用越南语输出，七节顺序不变，节标题可译为越南语
 
@@ -67,6 +67,10 @@ ${PATTERNS}
 ### 公正师父解盘框架（CONG_TAM_FRAMEWORK，越南语）
 
 ${CONG_TAM_FRAMEWORK}
+
+### 详细解盘提纲与星曜–现代职业对照（DAN_Y_MAU，越南语）
+
+${DAN_Y_MAU}
 
 ---
 

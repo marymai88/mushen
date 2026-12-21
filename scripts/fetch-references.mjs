@@ -55,6 +55,7 @@ await genModule("ziwei.ts", `Auto-generated from ${REPO}/ziwei-doushu/references
   "sihua.md",
   "patterns.md",
   "cong-tam-framework.md",
+  "dan-y-mau.md",
 ]);
 
 console.log("done");
