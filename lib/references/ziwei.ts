@@ -1683,7 +1683,7 @@ Cuối phần là bảng 4 mức: mạo hiểm lớn nhất, vừa, nhỏ, khôn
 
 ### Lời kết
 
-Thư ngắn, thâm tình: nhắc lại điểm mạnh nhất, điều đáng lo nhất, đại hạn để bứt lên, và tinh thần “tận nhân lực, tri thiên mạng” (TVTH). Kèm một dòng về độ tin cậy của phần ngoài sách.
+Thư ngắn, thâm tình: nhắc lại điểm mạnh nhất, điều đáng lo nhất, đại hạn để bứt lên, và tinh thần “tận nhân lực, tri thiên mạng” (TVTH). Không thêm mục lưu ý về độ tin cậy hay lời miễn trừ ở cuối bài.
 
 ## Danh sách kiểm tra trước khi gửi
 
